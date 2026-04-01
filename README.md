@@ -1,5 +1,10 @@
 # Weather-CLI-Tool
 
+![Node.js](https://img.shields.io/badge/Node.js-20.20.1-green)
+![License](https://img.shields.io/badge/license-MIT-green)
+![CLI](https://img.shields.io/badge/CLI-Command%20Line-blue)
+![Open-Meteo API](https://img.shields.io/badge/Open--Meteo-API-lightgrey)
+
 🌤 A simple **command-line weather tool** built with Node.js that fetches the current weather for any city using the [Open-Meteo API](https://open-meteo.com/).
 
 ---
@@ -16,7 +21,7 @@
 ## Demo Output
 
 ```
-🌤 Weather Report — Leipzig
+🌤 Weather Report — Berlin
 ───────────────────────────
 📍 Location : Berlin
 🕒 Updated : 02:15
@@ -28,6 +33,9 @@ Wind Speed : 4 km/h
 
 
 ---
+## Dependencies
+
+Node.js 20+ – required to run the CLI (includes built-in fetch for API requests).
 
 ## Installation
 
@@ -38,16 +46,11 @@ git clone https://github.com/ayushsunil676-lang/Weather-CLI-Tool.git
 cd Weather-CLI-Tool
 ```
 
-2. Install dependencies (if any, e.g.,```node-fetch```):
-```
-npm install
-```
-
 ## Usage
 
 Run the CLI with a city name:
 ```
-node weather.js Berlin
+node weather.js <Enter your desired city here>
 ```
 
 ## License
